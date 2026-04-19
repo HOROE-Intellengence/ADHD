@@ -1,0 +1,8 @@
+{
+  "name": "Gentle ADHD Body-Double",
+  "description": "极简本地化\"数字前额叶\"专注陪伴工具, 纯本地运行",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
